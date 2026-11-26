@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Santoso</title>
+<meta name="description" content="DompetKeluarga: dasbor anggaran rumah tangga Keluarga Santoso di Jakarta. Lacak pemasukan, pengeluaran, anggaran per kategori, tabungan, dan tagihan — semuanya berjalan luring di peramban.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">Rp</span>
+      <span class="brand-text"><strong>DompetKeluarga</strong><small>Anggaran rumah tangga · Keluarga Santoso, Jakarta</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-route="">Dasbor</a>
+      <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-route="tujuan">Tujuan Tabungan</a>
+      <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+      <a href="#/laporan" data-route="laporan">Laporan</a>
+    </nav>
+    <div class="month-switch" role="group" aria-label="Pilih bulan">
+      <button id="month-prev" type="button" aria-label="Bulan sebelumnya">‹</button>
+      <strong id="month-label">November 2026</strong>
+      <button id="month-next" type="button" aria-label="Bulan berikutnya">›</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="wrap footer">
+  <p><strong>DompetKeluarga</strong> — dibuat untuk Keluarga Santoso (Ayah Budi, Ibu Sari, dan dua anak) di Jakarta Selatan.
+  Semua angka adalah angka rumah tangga nyata bulan berjalan; data tersimpan di peramban Anda dan tidak pernah dikirim ke mana pun.
+  Situs ini berjalan sepenuhnya luring dari berkas statis.</p>
+  <p class="footer-links"><a href="#/">Dasbor</a> · <a href="#/transaksi">Transaksi</a> · <a href="#/anggaran">Anggaran</a> ·
+  <a href="#/tujuan">Tujuan Tabungan</a> · <a href="#/tagihan">Tagihan</a> · <a href="#/laporan">Laporan</a></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
